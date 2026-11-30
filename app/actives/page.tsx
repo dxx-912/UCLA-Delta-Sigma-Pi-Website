@@ -58,9 +58,11 @@ export default function ActivesPage() {
                     <p className="mt-3 text-[13px] font-bold text-ink">
                       {member.name}
                     </p>
-                    <p className="mt-0.5 text-[12px] italic text-neutral-500">
-                      Class of {member.gradYear}
-                    </p>
+                    {member.gradYear && (
+                      <p className="mt-0.5 text-[12px] italic text-neutral-500">
+                        Class of {member.gradYear}
+                      </p>
+                    )}
                   </Reveal>
                 ))}
               </div>

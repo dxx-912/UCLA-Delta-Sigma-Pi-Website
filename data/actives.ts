@@ -13,8 +13,10 @@
 
 export interface Active {
   name: string;
-  gradYear: number;
-  linkedin: string;
+  /** Omit until the chapter provides it; the grid hides the "Class of" line. */
+  gradYear?: number;
+  /** Omit until the chapter provides it; the photo gets no hover link. */
+  linkedin?: string;
   /** Same file used on the Leadership page for the 11 who are also officers. */
   photo?: string;
 }
@@ -26,8 +28,8 @@ export interface PledgeClass {
 
 const m = (
   name: string,
-  gradYear: number,
-  linkedin: string,
+  gradYear?: number,
+  linkedin?: string,
   photo?: string,
 ): Active => ({ name, gradYear, linkedin, photo });
 
@@ -449,6 +451,101 @@ export const pledgeClasses: PledgeClass[] = [
         2029,
         "https://www.linkedin.com/in/yujin-baik/",
         "/Headshots/cropped/Yujin Baik.jpg",
+      ),
+    ],
+  },
+  {
+    name: "Beta Lambda Class",
+    members: [
+      m(
+        "Ashley Chang",
+        undefined,
+        undefined,
+        "/Headshots/cropped/Ashley Chang.jpg",
+      ),
+      m(
+        "Caroline Wang",
+        undefined,
+        undefined,
+        "/Headshots/cropped/Caroline Wang.jpg",
+      ),
+      m(
+        "Claudia Do",
+        undefined,
+        undefined,
+        "/Headshots/cropped/Claudia Do.jpg",
+      ),
+      m(
+        "Evelyn Paik",
+        undefined,
+        undefined,
+        "/Headshots/cropped/Evelyn Paik.jpg",
+      ),
+      m(
+        "Frank Wang",
+        undefined,
+        undefined,
+        "/Headshots/cropped/Frank Wang.jpg",
+      ),
+      m(
+        "George Pang",
+        undefined,
+        undefined,
+        "/Headshots/cropped/George Pang.jpg",
+      ),
+      m(
+        "Inesh Kumaravel",
+        undefined,
+        undefined,
+        "/Headshots/cropped/Inesh Kumaravel.jpg",
+      ),
+      m(
+        "James Liu",
+        undefined,
+        undefined,
+        "/Headshots/cropped/James Liu.jpg",
+      ),
+      m(
+        "Joshua Niu",
+        undefined,
+        undefined,
+        "/Headshots/cropped/Joshua Niu.jpg",
+      ),
+      m(
+        "Kevin Liu",
+        undefined,
+        undefined,
+        "/Headshots/cropped/Kevin Liu.jpg",
+      ),
+      m(
+        "King California",
+        undefined,
+        undefined,
+        "/Headshots/cropped/King California.jpg",
+      ),
+      m(
+        "Lina Chung",
+        undefined,
+        undefined,
+        "/Headshots/cropped/Lina Chung.jpg",
+      ),
+      m(
+        "Neria Abbimutt",
+        undefined,
+        undefined,
+        "/Headshots/cropped/Neria Abbimutt.jpg",
+      ),
+      m(
+        "Salaj Bajaj",
+        undefined,
+        undefined,
+        "/Headshots/cropped/Salaj Bajaj.jpg",
+      ),
+      m(
+        "Zoe Lai",
+        undefined,
+        undefined,
+        "/Headshots/cropped/Zoe Lai.jpg",
       ),
     ],
   },
