@@ -80,12 +80,6 @@ export const pledgeClasses: PledgeClass[] = [
         "/Headshots/cropped/Loki Cheema.jpg",
       ),
       m(
-        "Neha Kondeti",
-        2027,
-        "https://www.linkedin.com/in/nehakondeti/",
-        "/Headshots/cropped/Neha Kondeti.jpg",
-      ),
-      m(
         "Sara Tatke",
         2027,
         "https://www.linkedin.com/in/sara-tatke/",
