@@ -5,8 +5,7 @@ export const AUTHOR_NAME = "Daniel Xing";
 export const AUTHOR_URL = "https://www.linkedin.com/in/dxing01/";
 
 export const INTEREST_FORM_URL =
-  "https://docs.google.com/forms/d/e/1FAIpQLScUq0S-LbZnMmOwWLjtTU1e8COOveUouuO2EQKJyE8In5705Q/viewform";
-
+  "https://forms.gle/FFs9Ai4w2PwRhw259";
 
 export type NavChild = { label: string; href: string };
 export type NavGroup = { label: string; children: NavChild[] };
