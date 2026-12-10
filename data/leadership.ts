@@ -34,16 +34,11 @@ export const executiveBoard: Officer[] = [
     linkedin: "https://www.linkedin.com/in/dxing01/",
   },
   {
-    name: "Cameron Loh",
-    title: "VP Pledge Education",
-    photo: "/Headshots/cropped/Cameron Loh.jpg",
-    linkedin: "https://www.linkedin.com/in/cloh1201/",
-  },
-  {
-    name: "Andrew Jin",
-    title: "VP Pledge Education",
-    photo: "/Headshots/cropped/Andrew Jin.jpg",
-    linkedin: "https://www.linkedin.com/in/andrew-jin-/",
+    name: "Vikram Dawar",
+    title: "External Vice President",
+    bio: "2nd-year student from the Bay Area studying Business Economics and Cognitive Science. This summer, Vikram interned at Carrum Health in San Francisco, and it also apart of Bruin Strategy Network. Vikram enjoys playing pickleball, hunting for the best dessert lattes, traveling, and trophy-farming on Brawl Stars.",
+    photo: "/Headshots/cropped/Vikram Dawar.jpg",
+    linkedin: "https://www.linkedin.com/in/vikramdawar/",
   },
   {
     name: "Dylan Loh",
@@ -52,10 +47,16 @@ export const executiveBoard: Officer[] = [
     linkedin: "https://www.linkedin.com/in/dylan-loh1201/",
   },
   {
-    name: "Vikram Dawar",
-    title: "VP Chapter Operations",
-    photo: "/Headshots/cropped/Vikram Dawar.jpg",
-    linkedin: "https://www.linkedin.com/in/vikramdawar/",
+    name: "Andrew Jin",
+    title: "VP Pledge Education",
+    photo: "/Headshots/cropped/Andrew Jin.jpg",
+    linkedin: "https://www.linkedin.com/in/andrew-jin-/",
+  },
+  {
+    name: "Cameron Loh",
+    title: "VP Pledge Education",
+    photo: "/Headshots/cropped/Cameron Loh.jpg",
+    linkedin: "https://www.linkedin.com/in/cloh1201/",
   },
   {
     name: "Nikhil Vijay",
@@ -67,6 +68,12 @@ export const executiveBoard: Officer[] = [
 
 export const directors: Officer[] = [
   {
+    name: "Ashley Chang",
+    title: "Director of Marketing",
+    photo: "/Headshots/cropped/Ashley Chang.jpg",
+    linkedin: "https://www.linkedin.com/in/ashley-chang-512566436",
+  },
+  {
     name: "Caroline Wang",
     title: "Director of Marketing",
     photo: "/Headshots/cropped/Caroline Wang.jpg",
@@ -77,12 +84,6 @@ export const directors: Officer[] = [
     title: "Director of Marketing",
     photo: "/Headshots/cropped/Evelyn Paik.jpg",
     linkedin: "https://www.linkedin.com/in/evelyn-paik/",
-  },
-  {
-    name: "Ashley Chang",
-    title: "Director of Marketing",
-    photo: "/Headshots/cropped/Ashley Chang.jpg",
-    linkedin: "https://www.linkedin.com/in/ashley-chang-512566436",
   },
   {
     name: "Kiera Wang",
@@ -121,28 +122,28 @@ export const directors: Officer[] = [
     linkedin: "https://www.linkedin.com/in/zoelai15",
   },
   {
-    name: "King California",
-    title: "Director of Professional Activities",
-    photo: "/Headshots/cropped/King California.jpg",
-    linkedin: "https://www.linkedin.com/in/kingcalifornia/",
-  },
-  {
     name: "George Pang",
     title: "Director of Professional Activities",
     photo: "/Headshots/cropped/George Pang.jpg",
     linkedin: "https://www.linkedin.com/in/georgecpang",
   },
   {
-    name: "Joshua Niu",
-    title: "Director of Community Service",
-    photo: "/Headshots/cropped/Joshua Niu.jpg",
-    linkedin: "https://www.linkedin.com/in/joshua-niu-77a07a375",
+    name: "King California",
+    title: "Director of Professional Activities",
+    photo: "/Headshots/cropped/King California.jpg",
+    linkedin: "https://www.linkedin.com/in/kingcalifornia/",
   },
   {
     name: "James Liu",
     title: "Director of Community Service",
     photo: "/Headshots/cropped/James Liu.jpg",
     linkedin: "https://www.linkedin.com/in/james-liu-94b41a438",
+  },
+  {
+    name: "Joshua Niu",
+    title: "Director of Community Service",
+    photo: "/Headshots/cropped/Joshua Niu.jpg",
+    linkedin: "https://www.linkedin.com/in/joshua-niu-77a07a375",
   },
   {
     name: "Claudia Do",
