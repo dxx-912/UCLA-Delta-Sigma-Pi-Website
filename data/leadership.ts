@@ -85,6 +85,12 @@ export const directors: Officer[] = [
     linkedin: "https://www.linkedin.com/in/ashley-chang-512566436",
   },
   {
+    name: "Kiera Wang",
+    title: "Director of Marketing",
+    photo: "/Headshots/cropped/Kiera Wang.jpg",
+    linkedin: "https://www.linkedin.com/in/kierawang/",
+  },
+  {
     name: "Evan Hsu",
     title: "Director of Finance",
     photo: "/Headshots/cropped/Evan Hsu.jpg",
