@@ -30,14 +30,14 @@ export const executiveBoard: Officer[] = [
   },
   {
     name: "Daniel Xing",
-    title: "Senior Vice President",
+    title: "Executive Vice President",
     bio: "2nd-year student from Toronto studying Economics and Cognitive Science. Daniel will be joining American Express this summer as a product management intern and is also the Director of Marketing for International Business at Bruins. Daniel enjoys lifting, running at Drake, and building projects with Claude.",
     photo: "/Headshots/cropped/Daniel Xing.jpg",
     linkedin: "https://www.linkedin.com/in/dxing01/",
   },
   {
     name: "Vikram Dawar",
-    title: "External Vice President",
+    title: "Senior Vice President",
     bio: "2nd-year student from the Bay Area studying Business Economics and Cognitive Science. Vikram interned at Carrum Health and will be joining eBay as a finance intern this summer. Vikram is also a part of Bruin Strategy Network and Impact Investing Group. Vikram enjoys playing pickleball, hunting for the best dessert lattes, traveling, and trophy-farming on Brawl Stars.",
     photo: "/Headshots/cropped/Vikram Dawar.jpg",
     linkedin: "https://www.linkedin.com/in/vikramdawar/",
