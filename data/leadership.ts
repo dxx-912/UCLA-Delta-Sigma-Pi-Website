@@ -31,7 +31,7 @@ export const executiveBoard: Officer[] = [
   {
     name: "Daniel Xing",
     title: "Executive Vice President",
-    bio: "2nd-year student from Toronto studying Economics and Cognitive Science. Daniel will be joining American Express this summer as a product management intern and is also the Director of Marketing for International Business at Bruins. Daniel enjoys lifting, running at Drake, and building projects with Claude in his free time.",
+    bio: "2nd-year student from Toronto studying Economics and Cognitive Science. Daniel will be joining American Express' ICS team as a product analyst this summer and is also the Director of Marketing for International Business for Bruins. Daniel enjoys lifting, running at Drake, and building projects with Claude.",
     photo: "/Headshots/cropped/Daniel Xing.jpg",
     linkedin: "https://www.linkedin.com/in/dxing01/",
   },
@@ -52,6 +52,7 @@ export const executiveBoard: Officer[] = [
   {
     name: "Andrew Jin",
     title: "VP Pledge Education",
+    bio: "3rd-year Business Economics major from Toronto. Andrew is interning as an equity research analyst at Chapman and is also a sector lead at Bruin Value Investing. In his free time, Andrew likes working out, eating pepperoni pizza, and playing basketball.",
     photo: "/Headshots/cropped/Andrew Jin.jpg",
     linkedin: "https://www.linkedin.com/in/andrew-jin-/",
   },
@@ -65,7 +66,7 @@ export const executiveBoard: Officer[] = [
   {
     name: "Nikhil Vijay",
     title: "Chancellor",
-    bio: "2nd-year Bay Area student studying Business Economics. Nikhil is interested in a career in banking and interned at Z5 Capital. Nikhil is also a part of Bruin Consulting and Bruin Hedge Fund. Nikhil enjoys playing pickleball, soccer, and Brawl Stars in his free time.",
+    bio: "2nd-year Bay Area student studying Business Economics and interested in a career in banking. Nikhil is also a part of Bruin Consulting and Bruin Hedge Fund. Nikhil enjoys playing pickleball, soccer, and studying philosophy in his free time.",
     photo: "/Headshots/cropped/Nikhil Vijay.jpg",
     linkedin: "https://www.linkedin.com/in/nikhilvijay-/",
   },
