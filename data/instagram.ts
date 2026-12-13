@@ -2,29 +2,40 @@
 //
 // Unlike the gallery carousel, order here is meaningful: newest post first,
 // left to right and top to bottom, mirroring the Instagram feed. The grid shows
-// 8 posts — when adding new ones, prepend them and drop the oldest off the end.
+// 8 posts, and the files are numbered 1-8 in that order.
 //
-// Filenames are the chapter's originals, verbatim — note the older numbering
-// has two of them written as "(4.0)" and "(5.0)". Keep them as-is so the files
-// can be matched back to their source posts.
+// Tiles are square and most covers are tall posters, so `object-cover` trims the
+// top and bottom. Covers whose headline would be cut get an override in POSITION.
 
 export interface InstagramPost {
   src: string;
   alt: string;
+  /** CSS `object-position` for the square crop. Omit for a centre crop. */
+  position?: string;
 }
 
 const DIR = "/images/Instagram photos";
 
+const POSITION: Record<string, string> = {
+  // landscape group photo — people sit left of centre
+  "2.jpg": "28% center",
+  // posters — keep the headline at the top in frame
+  "4.jpg": "center 21%",
+  "5.jpg": "center 10%",
+  "6.jpg": "center top",
+};
+
 export const instagramPosts: InstagramPost[] = [
-  "jeffrey offer.jpg",
-  "kayla offer.jpg",
-  "Instagram Image (0).jpg",
-  "Instagram Image (1).jpg",
-  "Instagram Image (2).jpg",
-  "Instagram Image (3).jpg",
-  "Instagram Image (4.0).jpg",
-  "Instagram Image (5.0).jpg",
+  "1.png",
+  "2.jpg",
+  "3.jpg",
+  "4.jpg",
+  "5.jpg",
+  "6.jpg",
+  "7.jpg",
+  "8.jpg",
 ].map((file, i) => ({
   src: `${DIR}/${file}`,
   alt: `UCLA Delta Sigma Pi Instagram post ${i + 1}`,
+  position: POSITION[file],
 }));

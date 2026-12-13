@@ -4,6 +4,7 @@ import CountUp from "@/components/CountUp";
 import Carousel from "@/components/Carousel";
 import HeroVideo from "@/components/HeroVideo";
 import CompanyLogo from "@/components/CompanyLogo";
+import { INSTAGRAM_URL } from "@/components/siteConfig";
 import { logoCategories, logoSpreadHeadline } from "@/data/logos";
 import { clubs, clubsHeadline } from "@/data/clubs";
 import { galleryPhotos } from "@/data/gallery";
@@ -11,14 +12,14 @@ import { instagramPosts } from "@/data/instagram";
 
 const stats = [
   {
-    number: 60,
+    number: 70,
     lead: <>+ Active Brothers.</>,
     body: "At Delta Sigma Pi, you'll meet some of the most talented, ambitious and driven people at UCLA from all walks of life.",
   },
   {
     number: 600,
     lead: <>+ Alumni.</>,
-    body: "From Wall Street to the entertainment industry, from San Franciscoto Singapore, you can find UCLA DSP alumni everywhere.",
+    body: "From Wall Street to the entertainment industry, from San Francisco to Singapore, you can find UCLA DSP alumni everywhere.",
   },
   {
     number: 20,
@@ -106,8 +107,8 @@ export default function HomePage() {
             <Reveal className="grid items-center gap-10 md:grid-cols-2">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/brotherhood photo.webp"
-                alt="UCLA Delta Sigma Pi brothers together at night"
+                src="/images/brotherhood photo.jpeg"
+                alt="UCLA Delta Sigma Pi brothers together outdoors in UCLA gear"
                 className="aspect-[4/3] w-full rounded-sm object-cover object-center"
                 loading="lazy"
               />
@@ -152,11 +153,11 @@ export default function HomePage() {
                   See where we&rsquo;ve gone
                 </Link>
               </div>
-              {/* Wider than the 4:3 slot, so object-cover trims the sides —
-                  the group is centred, so nobody is cut off. */}
+              {/* Portrait file in a 4:3 slot, so object-cover trims the top and
+                  bottom — the centre crop keeps every face in frame. */}
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/professionalism phoot.webp"
+                src="/images/professionalism photo.png"
                 alt="UCLA Delta Sigma Pi brothers in business attire on the steps"
                 className="aspect-[4/3] w-full rounded-sm object-cover object-center md:order-2"
                 loading="lazy"
@@ -267,7 +268,15 @@ export default function HomePage() {
         <div className="mx-auto max-w-[1000px] px-6">
           <Reveal>
             <h2 className="text-center font-display text-3xl font-bold">
-              Follow our journey on Instagram
+              Follow our journey on{" "}
+              <a
+                href={INSTAGRAM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline decoration-2 underline-offset-4 transition-opacity hover:opacity-80"
+              >
+                Instagram
+              </a>
             </h2>
           </Reveal>
           {/* Newest post first, left to right / top to bottom — see
@@ -279,7 +288,8 @@ export default function HomePage() {
                 key={post.src}
                 src={post.src}
                 alt={post.alt}
-                className="aspect-square w-full object-cover object-center"
+                className="aspect-square w-full object-cover"
+                style={{ objectPosition: post.position ?? "center" }}
                 loading="lazy"
               />
             ))}

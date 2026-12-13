@@ -1,13 +1,11 @@
 // Homepage photo carousel.
 //
-// The order here is deliberately shuffled rather than following the files'
-// numbering, and it is *hardcoded* rather than randomised at runtime: the
-// carousel renders on the server and hydrates on the client, so a fresh shuffle
-// on each render would produce two different orders and a hydration mismatch.
-// To reshuffle, reorder this array by hand.
+// Photos show in the order listed, which follows the files' numbering. The
+// homepage and Actives page both use this list.
 //
-// Files are landscape and the slots are square, so `object-cover` trims the
-// sides — every photo here was checked to survive a centre crop.
+// The slots are square, so `object-cover` trims the sides of landscape files and
+// the top/bottom of portrait ones. Photos that don't survive a plain centre crop
+// get an override in POSITION below.
 
 export interface GalleryPhoto {
   src: string;
@@ -31,31 +29,31 @@ export interface GalleryPhoto {
 const DIR = "/images/gallery photos";
 
 /** Per-file zoom past `object-cover`; everything else sits at cover scale. */
-const ZOOM: Record<string, number> = {
-  "gallery photo 5.JPG": 1.15,
-};
+const ZOOM: Record<string, number> = {};
 
 /** Per-file object-position overrides; everything else centre-crops. */
 const POSITION: Record<string, string> = {
-  // subject sits left of centre — nudge it right
-  "gallery photo 5.JPG": "20% center",
-  // subject sits right of centre — nudge it left
-  "gallery photo 10.JPEG": "69% center",
+  // portrait — keep the front row and paddles, trim the ceiling
+  "3.jpeg": "center bottom",
+  // faces sit right of centre — nudge left so the right edge isn't cut
+  "4.JPG": "79% center",
+  // line is wider than the square — leave out one end rather than cut two faces
+  "10.jpg": "66% center",
 };
 
 export const galleryPhotos: GalleryPhoto[] = [
-  "gallery photo 8.JPG",
-  "gallery photo 2.webp",
-  "Gallery Photo 11.jpg",
-  "gallery photo 3.webp",
-  "gallery photo 7.JPG",
-  "gallery photo 1.webp",
-  "gallery photo 6.JPG",
-  "Gallery Photo 12.jpg",
-  "gallery photo 9.JPG",
-  "gallery photo 5.JPG",
-  "gallery photo 10.JPEG",
-  "gallery photo 4.JPG",
+  "1.webp",
+  "2.webp",
+  "3.jpeg",
+  "4.JPG",
+  "5.JPG",
+  "6.jpg",
+  "7.jpg",
+  "8.JPG",
+  "9.webp",
+  "10.jpg",
+  "11.JPG",
+  "12.JPG",
 ].map((file) => ({
   src: `${DIR}/${file}`,
   alt: "UCLA Delta Sigma Pi brothers at a chapter event",

@@ -1,9 +1,11 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import Carousel from "@/components/Carousel";
 import Placeholder from "@/components/Placeholder";
 import PersonPhoto from "@/components/PersonPhoto";
 import Reveal from "@/components/Reveal";
 import { pledgeClasses } from "@/data/actives";
+import { galleryPhotos } from "@/data/gallery";
 
 export const metadata: Metadata = {
   title: "Actives — UCLA Delta Sigma Pi",
@@ -12,18 +14,9 @@ export const metadata: Metadata = {
 export default function ActivesPage() {
   return (
     <div className="bg-white">
-      {/* Hero group photo */}
-      <div className="mx-auto max-w-[1100px] px-6 pt-12">
-        {/* A 4:3 photo in a 16:7 banner, so object-cover drops 42% of the
-            height. Centring would cut the group off at the waist under a lot of
-            empty night sky, so the crop is pulled down to 80%. */}
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/images/actives photo.JPG"
-          alt="UCLA Delta Sigma Pi active brothers together by the pier at night"
-          className="aspect-[16/7] w-full object-cover object-[center_80%]"
-          loading="lazy"
-        />
+      {/* Photo gallery — same carousel and photos as the homepage */}
+      <div className="mx-auto max-w-[1200px] px-6 pt-12">
+        <Carousel photos={galleryPhotos} surface="light" />
       </div>
 
       <div className="mx-auto max-w-[1100px] px-6 py-12">

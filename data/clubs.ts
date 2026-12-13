@@ -47,12 +47,6 @@ export const clubs: Club[] = [
     "https://www.bruinvalueinvesting.org/",
   ),
   club(
-    "Bruins in Finance and Banking",
-    "BFB Logo.webp",
-    "https://www.bfbatucla.com/",
-  ),
-  club("Impact Investing Group", "IIG Logo.webp", "https://www.uclaiig.com/"),
-  club(
     "UConsulting",
     "UConsulting Logo.webp",
     "https://www.uconsultingla.com/",
@@ -62,13 +56,17 @@ export const clubs: Club[] = [
     "Bruin Consulting Logo.webp",
     "https://www.bruin.consulting/",
   ),
+
   club("Bruin Ventures", "BV Logo.webp", "https://www.uclabv.com/"),
+  club("Bruin AI", "bruin ai logo.jpeg", "https://bruinai.org/"),
+  club("Data Science Union", "dsu logo.png", "https://datascienceunion.com/"),
   club(
     "180 Degrees Consulting",
     "180DC Consulting Logo.webp",
     "https://www.ucla180dc.org/",
   ),
   club("Bruin Strategy Network", "BSN Logo.webp", "https://bruinstrategy.org/"),
+
   club(
     "International Business for Bruins",
     "IBB Logo.png",
@@ -80,9 +78,14 @@ export const clubs: Club[] = [
     "https://www.grcucla.com/",
   ),
   club(
-    "Business in Entertainment Association",
-    "BEA logo.webp",
-    "https://www.uclabea.com/",
+    "Bruins in Finance and Banking",
+    "BFB Logo.webp",
+    "https://www.bfbatucla.com/",
+  ),
+  club(
+    "Undergraduate Business Society",
+    "UBS logo.png",
+    "https://uclaubs.com/",
   ),
   club(
     "Bruin Private Equity",
@@ -90,11 +93,7 @@ export const clubs: Club[] = [
     "https://www.bruinprivateequity.com/",
   ),
 
-  club(
-    "Undergraduate Business Society",
-    "UBS logo.png",
-    "https://uclaubs.com/",
-  ),
+  club("Impact Investing Group", "IIG Logo.webp", "https://www.uclaiig.com/"),
   club(
     "Bruin Real Estate Association",
     "brea logo.webp",
@@ -105,7 +104,10 @@ export const clubs: Club[] = [
     "bruin quant traders logo.jpeg",
     "https://bruinquant.com/",
   ),
-  club("Data Science Union", "dsu logo.png", "https://datascienceunion.com/"),
+  club(
+    "Business in Entertainment Association",
+    "BEA logo.webp",
+    "https://www.uclabea.com/",
+  ),
   club("ACM at UCLA", "acm ucla.png", "https://www.uclaacm.com/"),
-  club("Bruin AI", "bruin ai logo.jpeg", "https://bruinai.org/"),
 ];

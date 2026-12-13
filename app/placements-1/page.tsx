@@ -36,12 +36,12 @@ export default function CareersOverviewPage() {
               </Link>
             </p>
           </div>
-          {/* Portrait source in a square slot, so object-cover trims the top
-              and bottom — the vanishing point stays centred. */}
+          {/* A single pre-made 2x2 collage, near enough square that the crop
+              only shaves a sliver off the sides. */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/skyscrapers looking up .webp"
-            alt="Looking up at a cluster of glass office towers"
+            src="/images/overview.png"
+            alt="Four UCLA Delta Sigma Pi brothers at the offices of Google, Barclays, JPMorganChase, and L.E.K."
             className="aspect-square w-full object-cover object-center"
             loading="lazy"
           />
