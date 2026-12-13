@@ -31,7 +31,7 @@ export const executiveBoard: Officer[] = [
   {
     name: "Daniel Xing",
     title: "Executive Vice President",
-    bio: "2nd-year student from Toronto studying Economics and Cognitive Science. Daniel will be joining American Express this summer as a product management intern and is also the Director of Marketing for International Business at Bruins. Daniel enjoys lifting, running at Drake, and building projects with Claude.",
+    bio: "2nd-year student from Toronto studying Economics and Cognitive Science. Daniel will be joining American Express this summer as a product management intern and is also the Director of Marketing for International Business at Bruins. Daniel enjoys lifting, running at Drake, and building projects with Claude in his free time.",
     photo: "/Headshots/cropped/Daniel Xing.jpg",
     linkedin: "https://www.linkedin.com/in/dxing01/",
   },
@@ -58,12 +58,14 @@ export const executiveBoard: Officer[] = [
   {
     name: "Cameron Loh",
     title: "VP Pledge Education",
+    bio: "3rd-year Business Economics major from Fullerton, California. Cameron interned at Kaiser Permanente and will be joining EY-Parthenon this summer as a strategy summer associate. Cameron enjoys golfing, watching movies, and investing in athletic outcomes in his free time.",
     photo: "/Headshots/cropped/Cameron Loh.jpg",
     linkedin: "https://www.linkedin.com/in/cloh1201/",
   },
   {
     name: "Nikhil Vijay",
     title: "Chancellor",
+    bio: "2nd-year Bay Area student studying Business Economics. Nikhil is interested in a career in banking and interned at Z5 Capital. Nikhil is also a part of Bruin Consulting and Bruin Hedge Fund. Nikhil enjoys playing pickleball, soccer, and Brawl Stars in his free time.",
     photo: "/Headshots/cropped/Nikhil Vijay.jpg",
     linkedin: "https://www.linkedin.com/in/nikhilvijay-/",
   },
