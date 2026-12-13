@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import RecruitmentTimeline from "@/components/RecruitmentTimeline";
 import { INTEREST_FORM_URL } from "@/components/siteConfig";
 
 export const metadata: Metadata = {
@@ -29,9 +30,8 @@ export default function JoinUsPage() {
         </header>
       </div>
 
-      {/* Recruitment timeline band. The flyer and timeline cards are
-          placeholders until the Winter 2027 schedule is final — swap in the
-          flyer image and <RecruitmentTimeline /> (data/recruitment.ts) then.
+      {/* Recruitment timeline band. Events come from data/recruitment.ts. The
+          flyer card is a placeholder until the Winter 2027 flyer is ready.
           flex-1 stretches the band down to the footer on tall screens. */}
       <section className="flex-1 bg-charcoal py-20 text-white">
         <div className="mx-auto max-w-[1200px] px-6">
@@ -45,9 +45,7 @@ export default function JoinUsPage() {
             <div className="flex min-h-[360px] items-center justify-center rounded-md border border-white/15 bg-white/5 p-8">
               <p className="text-sm italic text-white/60">Flyer coming soon</p>
             </div>
-            <div className="flex min-h-[360px] items-center justify-center rounded-md border border-white/15 bg-white/5 p-8">
-              <p className="text-sm italic text-white/60">Timeline coming soon</p>
-            </div>
+            <RecruitmentTimeline />
           </div>
         </div>
       </section>

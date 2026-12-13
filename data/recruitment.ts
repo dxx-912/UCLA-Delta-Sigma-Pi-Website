@@ -1,53 +1,46 @@
-// Recruitment timeline milestones for the Join Us page. Event names, order,
-// attire, exclusivity, dates (one event per day, Sept 28 – Oct 2, 2026), and
-// times are final — Mon–Thu run 7–9 PM, and Friday's Bid Interviews depend on
-// each candidate's scheduled slot. Professional Night and Aftermath don't
-// disclose a location publicly (invite-only); Bid Interviews doesn't either.
+// Recruitment timeline milestones for the Join Us page: one event per day,
+// January 11 – 15, 2027. The two open events list attire and time, with their
+// location TBD until the room is confirmed. The three invite-only events
+// deliberately show none of those details publicly.
 
 export interface RecruitmentMilestone {
   date: string;
   title: string;
-  attire: string;
-  time: string;
-  /** Omit to hide the Location field on the card. */
+  /** Omit any of these three to hide that field on the card. */
+  attire?: string;
+  time?: string;
   location?: string;
   inviteOnly?: boolean;
 }
 
 export const recruitmentMilestones: RecruitmentMilestone[] = [
   {
-    date: "Monday, September 28",
+    date: "Monday, January 11",
     title: "Meet the Chapter",
     attire: "Casual",
     time: "7:00–9:00 PM",
-    location: "Young Hall 4222C",
+    location: "TBD",
   },
   {
-    date: "Tuesday, September 29",
+    date: "Tuesday, January 12",
     title: "Social Night",
     attire: "Casual",
     time: "7:00–9:00 PM",
-    location: "Young Hall 4222C",
+    location: "TBD",
   },
   {
-    date: "Wednesday, September 30",
+    date: "Wednesday, January 13",
     title: "Professional Night",
-    attire: "Business Professional",
-    time: "7:00–9:00 PM",
     inviteOnly: true,
   },
   {
-    date: "Thursday, October 1",
+    date: "Thursday, January 14",
     title: "Aftermath",
-    attire: "Casual",
-    time: "7:00–9:00 PM",
     inviteOnly: true,
   },
   {
-    date: "Friday, October 2",
+    date: "Friday, January 15",
     title: "Bid Interviews",
-    attire: "Business Professional",
-    time: "Varies by interview slot",
     inviteOnly: true,
   },
 ];
