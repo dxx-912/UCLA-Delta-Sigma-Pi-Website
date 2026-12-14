@@ -11,7 +11,7 @@ export interface IndustrySection {
 
 export const heroHeadline = "Delta Sigma Pi takes you places.";
 export const heroBody =
-  "We believe that no one should forge through their career journey alone — which is why we've built a strong culture of mentorship to help members unlock their career potential. Thanks to the guidance and professional network we provide, our members have consistently achieved their career goals. From investment banking to entertainment, we have years of collective experience working at top companies.";
+  "We believe no student should go through their career journey alone—which is why we've built a strong culture of mentorship to help members unlock their career potential. Thanks to the guidance, mentorship, and professional network we provide, our brothers have consistently achieved their career goals. Whether it's banking, product, or entertainment, we have decades of collective experience working at the world's best companies.";
 
 export const industries: IndustrySection[] = [
   {

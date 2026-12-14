@@ -12,7 +12,7 @@ export default function JoinUsPage() {
       <div className="mx-auto max-w-[1100px] px-6 py-20">
         <header className="text-center">
           <h1 className="font-display text-4xl font-bold text-ink sm:text-5xl">
-            Join Us
+            Join Us - Winter 2027
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-sm leading-relaxed text-neutral-600">
             We are looking forward to hosting you for our upcoming Winter
@@ -43,7 +43,7 @@ export default function JoinUsPage() {
           </p>
           <div className="mt-14 grid gap-8 lg:grid-cols-2 lg:items-stretch">
             <div className="flex min-h-[360px] items-center justify-center rounded-md border border-white/15 bg-white/5 p-8">
-              <p className="text-sm italic text-white/60">Flyer coming soon</p>
+              <p className="text-sm italic text-white/60">More coming soon</p>
             </div>
             <RecruitmentTimeline />
           </div>

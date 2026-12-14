@@ -140,8 +140,8 @@ export default function HomePage() {
                 </h3>
                 <p className="mt-4 text-sm leading-relaxed text-neutral-600">
                   At Delta Sigma Pi, we mean business. For more than twenty
-                  years, this fraternity has proved itself to be one of the most
-                  elite career-focused, professionally successful organizations on campus. From 
+                  years, this fraternity has proved itself to be the most
+                  elite career-focused, professionally successful organization on campus. From 
                   investment banking to technology, our members continue to achieve the highest standards of 
                   success in their respective fields and have worked at some of
                   the world&rsquo;s best companies.
